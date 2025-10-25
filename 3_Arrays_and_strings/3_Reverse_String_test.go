@@ -20,6 +20,8 @@ func reverseString(s []string) {
 
 func Test_reverseString(t *testing.T) {
 	s := []string{"h", "e", "l", "l", "o"}
+
 	reverseString(s)
+
 	require.Equal(t, []string{"o", "l", "l", "e", "h"}, s)
 }
